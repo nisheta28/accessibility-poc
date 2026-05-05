@@ -1,0 +1,488 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0046434DC7360D6650AA7705 /* View+ResonanceFont.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB090EC71255CFEC181FA4AA /* View+ResonanceFont.swift */; };
+		01BA66A950916607EB852EB6 /* AudioPlaybackViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1BD4793B4C063A2A499814EE /* AudioPlaybackViewModel.swift */; };
+		04C39FF0B043DB431980392B /* ArtworkCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F2C5B4D6986E3DB92EF3C55 /* ArtworkCardView.swift */; };
+		1A2C8F350C93CB057951727E /* PlaybackState.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5FBD05B2C48D3A33928EA2C /* PlaybackState.swift */; };
+		1C29F7C9E2CB7DC9A9B3C698 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A6BE20595E34E16AE5AD433 /* RootView.swift */; };
+		2AEF89D4EC83680935188B56 /* SocialInterpretationsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41756F143EC39722DC91F31B /* SocialInterpretationsView.swift */; };
+		39AA91492F462CFA3492E1E1 /* artworks.json in Resources */ = {isa = PBXBuildFile; fileRef = 4D7DD21C63FCBCE4CABB1C1A /* artworks.json */; };
+		3FF603ED8E3B7BD0084D3282 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 65E2D5AA557B7548AF9470EA /* Assets.xcassets */; };
+		584261EC08D417C3AF1802C5 /* Color+Resonance.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8CAC7138B33A8853C0AC505 /* Color+Resonance.swift */; };
+		5B6FCDDDDB62BC9687A59750 /* AtkinsonHyperlegible-BoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = F3517E674EEECDF94067751F /* AtkinsonHyperlegible-BoldItalic.ttf */; };
+		5F875A44583E8A537EAFC27C /* ArtworkSelectionViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = CBCE5A32F81C11FD30EBB25E /* ArtworkSelectionViewModel.swift */; };
+		6841F6F353A8CDAD1813C749 /* ReflectionViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10ECD138635E0B6FF260479F /* ReflectionViewModel.swift */; };
+		695AF1B7E930A9091323A251 /* UIImage+DominantColors.swift in Sources */ = {isa = PBXBuildFile; fileRef = 016C6D5BB8040ACE48656B52 /* UIImage+DominantColors.swift */; };
+		6A89DCD00093FFDF7FF28D27 /* LensSelectionViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1DC0E8F089810014A874DFD0 /* LensSelectionViewModel.swift */; };
+		6D6DBFAE8ED2848CE68B98BD /* Font+Resonance.swift in Sources */ = {isa = PBXBuildFile; fileRef = F755960A58951439363D7690 /* Font+Resonance.swift */; };
+		7BBB45A1405FB3D78A1872C4 /* ArtworkGradientBackground.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F5B19FB8DB1FB191335F187 /* ArtworkGradientBackground.swift */; };
+		7C21A7822E500AC44131A64F /* LensCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C3EEB9B94D9CE22F849B263 /* LensCardView.swift */; };
+		7F7EA3C0F2257DE809E38C8F /* SpeechManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B6C550351383FFB58429712 /* SpeechManager.swift */; };
+		8EA1294CD6D5E467869673F1 /* PlaybackGestureOverlay.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47C6F99E545EB8E8A02EFE08 /* PlaybackGestureOverlay.swift */; };
+		99F31DC21B71AAD53ADE525D /* Artwork.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16ABF91EF93EBDAEC4233048 /* Artwork.swift */; };
+		A9478FBF115C7B97F6F85BF1 /* AtkinsonHyperlegible-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 590782DFEE09F725A27F4C77 /* AtkinsonHyperlegible-Bold.ttf */; };
+		A9A1C6B9D8967FEFB09BECD0 /* AudioPlaybackView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95CAFF44A33D43692B8FF471 /* AudioPlaybackView.swift */; };
+		BB0F0F811416621498A9D2F8 /* LensSelectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1178A5ECEC2820AFCDF4CF5A /* LensSelectionView.swift */; };
+		C065D4EE02AB793A05594FB3 /* DataService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE9DAE131B4F5D4C0CC59B54 /* DataService.swift */; };
+		C70477B56CDABAA5DFD1FF01 /* AppNavigationPath.swift in Sources */ = {isa = PBXBuildFile; fileRef = 62EE6A69C41AFF38F2F7E1B9 /* AppNavigationPath.swift */; };
+		D4EB922927814026B8F50B34 /* SocialViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 32B7E55B44D9F659D67D5C1E /* SocialViewModel.swift */; };
+		D5E42D9EB5517592008B8BD8 /* ArtworkSelectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7409384DDDF9F3DF1B53ABE /* ArtworkSelectionView.swift */; };
+		D8A54C6D9FC9A0252D67A934 /* AtkinsonHyperlegible-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D6C6C4BE2DDD9011859CBCD3 /* AtkinsonHyperlegible-Italic.ttf */; };
+		D9B096DFCD32F4B86A2C2731 /* QRScanView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 088CE924F22E38E7E2BB25A7 /* QRScanView.swift */; };
+		E0AC40FEA343F46712EABF35 /* ResonanceApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A7F56AD0FB0DE5A02C1FCBD /* ResonanceApp.swift */; };
+		E3218F60690C2516BC16F3D6 /* AtkinsonHyperlegible-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = CBB321C16D188D4714C6F74E /* AtkinsonHyperlegible-Regular.ttf */; };
+		E843C3505A0FE9109BF7E275 /* RecordingManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53AF085079DB4221E7E6D52A /* RecordingManager.swift */; };
+		FC954D4538BFEEEBDBC26FC8 /* ReflectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D291F148D7634C1C96F972C6 /* ReflectionView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		016C6D5BB8040ACE48656B52 /* UIImage+DominantColors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UIImage+DominantColors.swift"; sourceTree = "<group>"; };
+		088CE924F22E38E7E2BB25A7 /* QRScanView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QRScanView.swift; sourceTree = "<group>"; };
+		10ECD138635E0B6FF260479F /* ReflectionViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReflectionViewModel.swift; sourceTree = "<group>"; };
+		1178A5ECEC2820AFCDF4CF5A /* LensSelectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LensSelectionView.swift; sourceTree = "<group>"; };
+		16ABF91EF93EBDAEC4233048 /* Artwork.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Artwork.swift; sourceTree = "<group>"; };
+		1BD4793B4C063A2A499814EE /* AudioPlaybackViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioPlaybackViewModel.swift; sourceTree = "<group>"; };
+		1DC0E8F089810014A874DFD0 /* LensSelectionViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LensSelectionViewModel.swift; sourceTree = "<group>"; };
+		2A7F56AD0FB0DE5A02C1FCBD /* ResonanceApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResonanceApp.swift; sourceTree = "<group>"; };
+		2F5B19FB8DB1FB191335F187 /* ArtworkGradientBackground.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArtworkGradientBackground.swift; sourceTree = "<group>"; };
+		32B7E55B44D9F659D67D5C1E /* SocialViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SocialViewModel.swift; sourceTree = "<group>"; };
+		388FB56E7E961156144107A6 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		3F2C5B4D6986E3DB92EF3C55 /* ArtworkCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArtworkCardView.swift; sourceTree = "<group>"; };
+		41756F143EC39722DC91F31B /* SocialInterpretationsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SocialInterpretationsView.swift; sourceTree = "<group>"; };
+		47C6F99E545EB8E8A02EFE08 /* PlaybackGestureOverlay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaybackGestureOverlay.swift; sourceTree = "<group>"; };
+		4C3EEB9B94D9CE22F849B263 /* LensCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LensCardView.swift; sourceTree = "<group>"; };
+		4D7DD21C63FCBCE4CABB1C1A /* artworks.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = artworks.json; sourceTree = "<group>"; };
+		53AF085079DB4221E7E6D52A /* RecordingManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordingManager.swift; sourceTree = "<group>"; };
+		590782DFEE09F725A27F4C77 /* AtkinsonHyperlegible-Bold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "AtkinsonHyperlegible-Bold.ttf"; sourceTree = "<group>"; };
+		62EE6A69C41AFF38F2F7E1B9 /* AppNavigationPath.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppNavigationPath.swift; sourceTree = "<group>"; };
+		65E2D5AA557B7548AF9470EA /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		7A6BE20595E34E16AE5AD433 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		95CAFF44A33D43692B8FF471 /* AudioPlaybackView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioPlaybackView.swift; sourceTree = "<group>"; };
+		9B6C550351383FFB58429712 /* SpeechManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechManager.swift; sourceTree = "<group>"; };
+		A008E26078DD1138835E98D9 /* Resonance.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Resonance.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AE9DAE131B4F5D4C0CC59B54 /* DataService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataService.swift; sourceTree = "<group>"; };
+		C5FBD05B2C48D3A33928EA2C /* PlaybackState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaybackState.swift; sourceTree = "<group>"; };
+		CBB321C16D188D4714C6F74E /* AtkinsonHyperlegible-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "AtkinsonHyperlegible-Regular.ttf"; sourceTree = "<group>"; };
+		CBCE5A32F81C11FD30EBB25E /* ArtworkSelectionViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArtworkSelectionViewModel.swift; sourceTree = "<group>"; };
+		D291F148D7634C1C96F972C6 /* ReflectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReflectionView.swift; sourceTree = "<group>"; };
+		D6C6C4BE2DDD9011859CBCD3 /* AtkinsonHyperlegible-Italic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "AtkinsonHyperlegible-Italic.ttf"; sourceTree = "<group>"; };
+		DB090EC71255CFEC181FA4AA /* View+ResonanceFont.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "View+ResonanceFont.swift"; sourceTree = "<group>"; };
+		F3517E674EEECDF94067751F /* AtkinsonHyperlegible-BoldItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "AtkinsonHyperlegible-BoldItalic.ttf"; sourceTree = "<group>"; };
+		F7409384DDDF9F3DF1B53ABE /* ArtworkSelectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArtworkSelectionView.swift; sourceTree = "<group>"; };
+		F755960A58951439363D7690 /* Font+Resonance.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Font+Resonance.swift"; sourceTree = "<group>"; };
+		F8CAC7138B33A8853C0AC505 /* Color+Resonance.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Color+Resonance.swift"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		05933EF3BD4D01CCDEB19710 /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				4D7DD21C63FCBCE4CABB1C1A /* artworks.json */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		2A77AFB649B06CA0F74FF3FF /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A008E26078DD1138835E98D9 /* Resonance.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		359D38C4A8B6A2F28606EF83 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				F7409384DDDF9F3DF1B53ABE /* ArtworkSelectionView.swift */,
+				95CAFF44A33D43692B8FF471 /* AudioPlaybackView.swift */,
+				1178A5ECEC2820AFCDF4CF5A /* LensSelectionView.swift */,
+				088CE924F22E38E7E2BB25A7 /* QRScanView.swift */,
+				D291F148D7634C1C96F972C6 /* ReflectionView.swift */,
+				7A6BE20595E34E16AE5AD433 /* RootView.swift */,
+				41756F143EC39722DC91F31B /* SocialInterpretationsView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		3B152DC73158FCAD03923D83 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				62EE6A69C41AFF38F2F7E1B9 /* AppNavigationPath.swift */,
+				CBCE5A32F81C11FD30EBB25E /* ArtworkSelectionViewModel.swift */,
+				1BD4793B4C063A2A499814EE /* AudioPlaybackViewModel.swift */,
+				1DC0E8F089810014A874DFD0 /* LensSelectionViewModel.swift */,
+				10ECD138635E0B6FF260479F /* ReflectionViewModel.swift */,
+				32B7E55B44D9F659D67D5C1E /* SocialViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		3E61E58C69A035E25AE6EB53 /* Resonance */ = {
+			isa = PBXGroup;
+			children = (
+				65E2D5AA557B7548AF9470EA /* Assets.xcassets */,
+				388FB56E7E961156144107A6 /* Info.plist */,
+				2A7F56AD0FB0DE5A02C1FCBD /* ResonanceApp.swift */,
+				57CCA20E8786B2BFD7BBDA69 /* Components */,
+				05933EF3BD4D01CCDEB19710 /* Data */,
+				50489F07C735F3D3A1A39DD3 /* Extensions */,
+				C6DEB66D3AA32B2BD3F2A687 /* Fonts */,
+				61BF8AC585F5B859FD35C82A /* Models */,
+				FF5205DB06E073D0E7FA4C1E /* Services */,
+				3B152DC73158FCAD03923D83 /* ViewModels */,
+				359D38C4A8B6A2F28606EF83 /* Views */,
+			);
+			path = Resonance;
+			sourceTree = "<group>";
+		};
+		50489F07C735F3D3A1A39DD3 /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				F8CAC7138B33A8853C0AC505 /* Color+Resonance.swift */,
+				F755960A58951439363D7690 /* Font+Resonance.swift */,
+				016C6D5BB8040ACE48656B52 /* UIImage+DominantColors.swift */,
+				DB090EC71255CFEC181FA4AA /* View+ResonanceFont.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		57CCA20E8786B2BFD7BBDA69 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				3F2C5B4D6986E3DB92EF3C55 /* ArtworkCardView.swift */,
+				2F5B19FB8DB1FB191335F187 /* ArtworkGradientBackground.swift */,
+				4C3EEB9B94D9CE22F849B263 /* LensCardView.swift */,
+				47C6F99E545EB8E8A02EFE08 /* PlaybackGestureOverlay.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		61BF8AC585F5B859FD35C82A /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				16ABF91EF93EBDAEC4233048 /* Artwork.swift */,
+				C5FBD05B2C48D3A33928EA2C /* PlaybackState.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		767D7001CBEA7CB689D0DD7D = {
+			isa = PBXGroup;
+			children = (
+				3E61E58C69A035E25AE6EB53 /* Resonance */,
+				2A77AFB649B06CA0F74FF3FF /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C6DEB66D3AA32B2BD3F2A687 /* Fonts */ = {
+			isa = PBXGroup;
+			children = (
+				590782DFEE09F725A27F4C77 /* AtkinsonHyperlegible-Bold.ttf */,
+				F3517E674EEECDF94067751F /* AtkinsonHyperlegible-BoldItalic.ttf */,
+				D6C6C4BE2DDD9011859CBCD3 /* AtkinsonHyperlegible-Italic.ttf */,
+				CBB321C16D188D4714C6F74E /* AtkinsonHyperlegible-Regular.ttf */,
+			);
+			path = Fonts;
+			sourceTree = "<group>";
+		};
+		FF5205DB06E073D0E7FA4C1E /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				AE9DAE131B4F5D4C0CC59B54 /* DataService.swift */,
+				53AF085079DB4221E7E6D52A /* RecordingManager.swift */,
+				9B6C550351383FFB58429712 /* SpeechManager.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0F3C53BD9D06691F17971225 /* Resonance */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 46738630589726F85648007C /* Build configuration list for PBXNativeTarget "Resonance" */;
+			buildPhases = (
+				884B4B7D1A23A13160D01E9F /* Sources */,
+				D917FCADC11AA6BE8BC7C865 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Resonance;
+			packageProductDependencies = (
+			);
+			productName = Resonance;
+			productReference = A008E26078DD1138835E98D9 /* Resonance.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		82DD14A371CBBD071FC718E7 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+			};
+			buildConfigurationList = C644465E6EFCE85BFC3622D7 /* Build configuration list for PBXProject "Resonance" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 767D7001CBEA7CB689D0DD7D;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 2A77AFB649B06CA0F74FF3FF /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				0F3C53BD9D06691F17971225 /* Resonance */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		D917FCADC11AA6BE8BC7C865 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3FF603ED8E3B7BD0084D3282 /* Assets.xcassets in Resources */,
+				A9478FBF115C7B97F6F85BF1 /* AtkinsonHyperlegible-Bold.ttf in Resources */,
+				5B6FCDDDDB62BC9687A59750 /* AtkinsonHyperlegible-BoldItalic.ttf in Resources */,
+				D8A54C6D9FC9A0252D67A934 /* AtkinsonHyperlegible-Italic.ttf in Resources */,
+				E3218F60690C2516BC16F3D6 /* AtkinsonHyperlegible-Regular.ttf in Resources */,
+				39AA91492F462CFA3492E1E1 /* artworks.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		884B4B7D1A23A13160D01E9F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C70477B56CDABAA5DFD1FF01 /* AppNavigationPath.swift in Sources */,
+				99F31DC21B71AAD53ADE525D /* Artwork.swift in Sources */,
+				04C39FF0B043DB431980392B /* ArtworkCardView.swift in Sources */,
+				7BBB45A1405FB3D78A1872C4 /* ArtworkGradientBackground.swift in Sources */,
+				D5E42D9EB5517592008B8BD8 /* ArtworkSelectionView.swift in Sources */,
+				5F875A44583E8A537EAFC27C /* ArtworkSelectionViewModel.swift in Sources */,
+				A9A1C6B9D8967FEFB09BECD0 /* AudioPlaybackView.swift in Sources */,
+				01BA66A950916607EB852EB6 /* AudioPlaybackViewModel.swift in Sources */,
+				584261EC08D417C3AF1802C5 /* Color+Resonance.swift in Sources */,
+				C065D4EE02AB793A05594FB3 /* DataService.swift in Sources */,
+				6D6DBFAE8ED2848CE68B98BD /* Font+Resonance.swift in Sources */,
+				7C21A7822E500AC44131A64F /* LensCardView.swift in Sources */,
+				BB0F0F811416621498A9D2F8 /* LensSelectionView.swift in Sources */,
+				6A89DCD00093FFDF7FF28D27 /* LensSelectionViewModel.swift in Sources */,
+				8EA1294CD6D5E467869673F1 /* PlaybackGestureOverlay.swift in Sources */,
+				1A2C8F350C93CB057951727E /* PlaybackState.swift in Sources */,
+				D9B096DFCD32F4B86A2C2731 /* QRScanView.swift in Sources */,
+				E843C3505A0FE9109BF7E275 /* RecordingManager.swift in Sources */,
+				FC954D4538BFEEEBDBC26FC8 /* ReflectionView.swift in Sources */,
+				6841F6F353A8CDAD1813C749 /* ReflectionViewModel.swift in Sources */,
+				E0AC40FEA343F46712EABF35 /* ResonanceApp.swift in Sources */,
+				1C29F7C9E2CB7DC9A9B3C698 /* RootView.swift in Sources */,
+				2AEF89D4EC83680935188B56 /* SocialInterpretationsView.swift in Sources */,
+				D4EB922927814026B8F50B34 /* SocialViewModel.swift in Sources */,
+				7F7EA3C0F2257DE809E38C8F /* SpeechManager.swift in Sources */,
+				695AF1B7E930A9091323A251 /* UIImage+DominantColors.swift in Sources */,
+				0046434DC7360D6650AA7705 /* View+ResonanceFont.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		9023CB7C9E0B446362A1C0FF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		CD318E8E073FCE759CF26A3A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = Resonance/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.atharvanayak.resonance;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		D8A5586F9ED7024C623C5F57 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		DE061398C488258BEBAFC71B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = V69PL7U8EX;
+				INFOPLIST_FILE = Resonance/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.atharvanayak.resonance;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		46738630589726F85648007C /* Build configuration list for PBXNativeTarget "Resonance" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DE061398C488258BEBAFC71B /* Debug */,
+				CD318E8E073FCE759CF26A3A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		C644465E6EFCE85BFC3622D7 /* Build configuration list for PBXProject "Resonance" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9023CB7C9E0B446362A1C0FF /* Debug */,
+				D8A5586F9ED7024C623C5F57 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 82DD14A371CBBD071FC718E7 /* Project object */;
+}
